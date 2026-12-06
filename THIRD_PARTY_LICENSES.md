@@ -2,7 +2,7 @@
 
 - **Package:** `ellmos-sensation` (`0.1.0`)
 - **Project License:** `MIT` (see [LICENSE](LICENSE))
-- **Repository:** <https://github.com/ellmos-ai/ellmos-sensation>
+- **Repository:** <https://github.com/open201miles/201miles-sensation>
 - **Re-Audit:** `2026-11-18`
 
 ---

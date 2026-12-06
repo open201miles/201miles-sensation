@@ -59,7 +59,7 @@ def test_pep561_py_typed_and_required_release_files():
     assert (ROOT / "CHANGELOG.md").is_file()
 
     security_text = (ROOT / "SECURITY.md").read_text(encoding="utf-8")
-    assert "https://github.com/ellmos-ai/ellmos-sensation/security/advisories/new" in security_text
+    assert "https://github.com/open201miles/201miles-sensation/security/advisories/new" in security_text
     assert "48 hours" in security_text and "48 Stunden" in security_text
     assert "5 business days" in security_text and "5 Werktagen" in security_text
     assert "30 calendar days" in security_text and "30 Kalendertagen" in security_text
@@ -100,7 +100,7 @@ def test_module_manifest_v2_schema_compliance():
     assert manifest["boundaries"]["network"] == "none"
     assert manifest["boundaries"]["data"] == "user-local"
     assert manifest["source_of_truth"]["type"] == "git-repository"
-    assert manifest["source_of_truth"]["repository"] == "https://github.com/ellmos-ai/ellmos-sensation"
+    assert manifest["source_of_truth"]["repository"] == "https://github.com/open201miles/201miles-sensation"
 
 
 def test_gitignore_and_todo_status_contract():

@@ -54,7 +54,7 @@ Die Tests liegen in `tests/test_sensation_hub.py` (Aufruf mit `pytest`).
 
 ## Bezug zu ellmos und Open Ocean
 
-`ellmos-sensation` gehört zu den Erweiterungsmodulen in der Modulzuordnung von [Open Ocean](https://github.com/ellmos-ai/open-ocean). Das Gate soll einen am Rechner arbeitenden Nutzer vor der Automation durch [open-compute](https://github.com/ellmos-ai/open-compute) schützen; die Anbindung auf der open-compute-Seite ist nicht Teil dieses Repositories. Die Modul-Metadaten stehen in `ellmos-module.v2.json`.
+`ellmos-sensation` gehört zu den Erweiterungsmodulen in der Modulzuordnung von [Open Ocean](https://github.com/open201miles/201miles-adaptive-installer). Das Gate soll einen am Rechner arbeitenden Nutzer vor der Automation durch [open-compute](https://github.com/open201miles/open-compute) schützen; die Anbindung auf der open-compute-Seite ist nicht Teil dieses Repositories. Die Modul-Metadaten stehen in `ellmos-module.v2.json`.
 
 ## Lizenz
 
