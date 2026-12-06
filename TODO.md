@@ -2,7 +2,7 @@
 
 **Audit Date:** 2026-11-18
 **Auditor:** AI Security & Dependency Audit (`ellmos-ai`)
-**Target Repo:** `ellmos-ai/ellmos-sensation`
+**Target Repo:** `open201miles/201miles-sensation`
 **Version:** `0.1.0` (`development` / `public`)
 
 ---

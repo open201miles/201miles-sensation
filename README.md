@@ -54,7 +54,7 @@ Tests live in `tests/test_sensation_hub.py` (run with `pytest`).
 
 ## Relation to ellmos and Open Ocean
 
-`ellmos-sensation` is one of the extension modules listed in the [Open Ocean](https://github.com/ellmos-ai/open-ocean) module map. Its gate is meant to protect a user who is working at the machine from [open-compute](https://github.com/ellmos-ai/open-compute) automation; the integration on the open-compute side is not part of this repository. Module metadata is in `ellmos-module.v2.json`.
+`ellmos-sensation` is one of the extension modules listed in the [Open Ocean](https://github.com/open201miles/201miles-adaptive-installer) module map. Its gate is meant to protect a user who is working at the machine from [open-compute](https://github.com/open201miles/open-compute) automation; the integration on the open-compute side is not part of this repository. Module metadata is in `ellmos-module.v2.json`.
 
 ## License
 
