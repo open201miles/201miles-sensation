@@ -1,0 +1,29 @@
+# ellmos-sensation - LLM & Agent Overview
+
+> Permission-gated device sensing for BACH and Open Ocean: camera presence, microphone ambient level, sound cues and a presence gate for open-compute (Python >= 3.10, MIT License, no runtime dependencies).
+
+## Summary
+
+`ellmos-sensation` (`0.1.0`) defines explicit, fail-closed permissions (`camera` and `microphone` default to `False`), observation data types, a presence gate and a sound-cue generator. It does not capture camera frames or microphone audio itself; real values come from injected `detector=` / `sampler=` callables, otherwise the sensors return fixed placeholder values.
+
+## Entry Points
+
+- **CLI:** `ellmos-sensation status | presence [--allow-camera] | open-compute-gate [--allow-camera] [--idle-seconds N]` (JSON on stdout)
+- **Python API (`ellmos_sensation`):** `SensationHub`, `SensationPermissions`, `CameraPresenceSensor`, `MicrophoneAmbientSensor`, `SoundSynthesizer`, `OpenComputePresenceGate`
+- **Product Skill:** [SKILL.md](SKILL.md)
+
+## Install (isolated)
+
+`python -m venv .venv`, activate it, then `python -m pip install -e ".[dev]"`. Never install into the system interpreter.
+
+## Key Files
+
+- Package config: `pyproject.toml`, `MANIFEST.in`, `ellmos-module.v2.json`
+- Source: `src/ellmos_sensation/` (`sensor_hub.py`, `cli.py`)
+- Governance & docs: `README.md`, `README_de.md`, `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `THIRD_PARTY_LICENSES.md`, `CHANGELOG.md`, `SKILL.md`
+- Tests: `tests/` (`python -m pytest -q`, `ruff check .`)
+
+## Last Checked
+
+- **Date:** `2026-12-14`
+- **Version:** `0.1.0`

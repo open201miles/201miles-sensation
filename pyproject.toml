@@ -23,11 +23,22 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = []
+keywords = [
+    "ellmos",
+    "sensation",
+    "presence-detection",
+    "ambient-audio",
+    "sound-synthesis",
+    "permissions",
+    "fail-closed",
+    "zero-egress",
+]
 
 [project.urls]
 Homepage = "https://github.com/open201miles/201miles-sensation"
 Repository = "https://github.com/open201miles/201miles-sensation"
 Changelog = "https://github.com/open201miles/201miles-sensation/blob/main/CHANGELOG.md"
+Contributing = "https://github.com/open201miles/201miles-sensation/blob/main/CONTRIBUTING.md"
 Security = "https://github.com/open201miles/201miles-sensation/blob/main/SECURITY.md"
 "Third-Party Licenses" = "https://github.com/open201miles/201miles-sensation/blob/main/THIRD_PARTY_LICENSES.md"
 Issues = "https://github.com/open201miles/201miles-sensation/issues"

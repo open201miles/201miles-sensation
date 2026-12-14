@@ -4,7 +4,7 @@
 
 # ellmos-sensation
 
-[English](README.md) | **Deutsch**
+[English](README.md) | **Deutsch** · **LLM / Agent:** [llms.txt](llms.txt) · [SKILL.md](SKILL.md)
 
 Berechtigungsgesteuerte Gerätesensorik für das ellmos-Ökosystem (BACH, Open Ocean): Kamera-Präsenz („sitzt der Nutzer am PC?"), Mikrofon-Umgebungspegel, kurze Klangsignale und ein Präsenz-Gate, das `open-compute` mitteilt, wann die Desktop-Automation pausieren soll. Ein kleines, abhängigkeitsfreies Python-Paket um ausdrückliche, fail-closed Berechtigungen.
 
@@ -32,6 +32,10 @@ pip install -e .
 pip install -e ".[dev]"   # pytest
 ```
 
+### Kopierbarer LLM-Installationsauftrag
+
+> Lege eine isolierte virtuelle Umgebung an und installiere diesen Checkout hinein: `python -m venv .venv`, aktivieren (`.venv/Scripts/activate` unter Windows, sonst `source .venv/bin/activate`), dann `python -m pip install -e ".[dev]"`. Prüfe mit `ellmos-sensation status` und `python -m pytest -q`. Nicht in den System-Interpreter installieren. Kamera und Mikrofon bleiben ausgeschaltet, solange du sie nicht ausdrücklich freigibst.
+
 ## Nutzung
 
 ```bash
@@ -50,12 +54,24 @@ hub = SensationHub(
 print(hub.open_compute_gate.evaluate(hub.permissions)["should_pause_open_compute"])  # False
 ```
 
-Die Tests liegen in `tests/test_sensation_hub.py` (Aufruf mit `pytest`).
+Die Tests liegen in `tests/test_sensation_hub.py` und `tests/test_metadata.py` (Aufruf mit `pytest`, `ruff check .` und `ruff format --check .`).
 
 ## Bezug zu ellmos und Open Ocean
 
 `ellmos-sensation` gehört zu den Erweiterungsmodulen in der Modulzuordnung von [Open Ocean](https://github.com/open201miles/201miles-adaptive-installer). Das Gate soll einen am Rechner arbeitenden Nutzer vor der Automation durch [open-compute](https://github.com/open201miles/open-compute) schützen; die Anbindung auf der open-compute-Seite ist nicht Teil dieses Repositories. Die Modul-Metadaten stehen in `ellmos-module.v2.json`.
 
+## Sicherheit & Governance
+
+- [Sicherheitsrichtlinie](SECURITY.md) — Fail-Closed-Berechtigungen, Zero-Egress-RAM-Only-Grenzen und Meldewege (`48h` / `5d` / `30d` SLAs)
+- [Beitragsrichtlinie](CONTRIBUTING.md) — lokaler Prüf-Workflow und Pull-Request-Regeln
+- [Verhaltenskodex](CODE_OF_CONDUCT.md) — zweisprachige Community-Standards
+- [Änderungsprotokoll](CHANGELOG.md) — Versionshistorie nach Keep a Changelog
+- [Drittanbieter-Lizenzen & SBOM](THIRD_PARTY_LICENSES.md) — keine externen Laufzeitabhängigkeiten
+
 ## Lizenz
 
-MIT, wie in `pyproject.toml` angegeben.
+[MIT](LICENSE), wie in `pyproject.toml` angegeben.
+
+---
+
+Idee & Abnahme: Geiger · Textassistenz: LLM-gestützt

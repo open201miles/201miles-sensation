@@ -4,7 +4,7 @@
 
 # ellmos-sensation
 
-**English** | [Deutsch](README_de.md)
+**English** | [Deutsch](README_de.md) · **LLM / Agent:** [llms.txt](llms.txt) · [SKILL.md](SKILL.md)
 
 Permission-gated device sensing for the ellmos ecosystem (BACH, Open Ocean): camera presence ("is the user at the PC?"), microphone ambient level, short sound cues, and a presence gate that tells `open-compute` when to pause desktop automation. A small, dependency-free Python package built around explicit, fail-closed permissions.
 
@@ -32,6 +32,10 @@ pip install -e .
 pip install -e ".[dev]"   # pytest
 ```
 
+### Copyable LLM install prompt
+
+> Create an isolated virtual environment and install this checkout into it: `python -m venv .venv`, activate it (`.venv/Scripts/activate` on Windows, `source .venv/bin/activate` elsewhere), then `python -m pip install -e ".[dev]"`. Verify with `ellmos-sensation status` and `python -m pytest -q`. Do not install into the system interpreter. The camera and microphone stay disabled unless you grant them explicitly.
+
 ## Usage
 
 ```bash
@@ -50,12 +54,24 @@ hub = SensationHub(
 print(hub.open_compute_gate.evaluate(hub.permissions)["should_pause_open_compute"])  # False
 ```
 
-Tests live in `tests/test_sensation_hub.py` (run with `pytest`).
+Tests live in `tests/test_sensation_hub.py` and `tests/test_metadata.py` (run with `pytest`, `ruff check .`, and `ruff format --check .`).
 
 ## Relation to ellmos and Open Ocean
 
 `ellmos-sensation` is one of the extension modules listed in the [Open Ocean](https://github.com/open201miles/201miles-adaptive-installer) module map. Its gate is meant to protect a user who is working at the machine from [open-compute](https://github.com/open201miles/open-compute) automation; the integration on the open-compute side is not part of this repository. Module metadata is in `ellmos-module.v2.json`.
 
+## Security & Governance
+
+- [Security Policy](SECURITY.md) — fail-closed permissions, zero-egress RAM-only boundaries, and vulnerability reporting (`48h` / `5d` / `30d` SLAs)
+- [Contributing Guide](CONTRIBUTING.md) — local verification workflow and PR guidelines
+- [Code of Conduct](CODE_OF_CONDUCT.md) — bilingual community standards
+- [Changelog](CHANGELOG.md) — version history under Keep a Changelog
+- [Third-Party Licenses & SBOM](THIRD_PARTY_LICENSES.md) — zero external runtime dependencies
+
 ## License
 
-MIT, as declared in `pyproject.toml`.
+[MIT](LICENSE), as declared in `pyproject.toml`.
+
+---
+
+Idea & acceptance: Geiger · Text assistance: LLM-assisted
