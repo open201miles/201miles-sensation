@@ -14,7 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Expanded contract and CLI boundary tests in `tests/test_metadata.py` and `tests/test_sensation_hub.py`.
 
 ### Changed
-- Hardened `.github/workflows/ci.yml` with `concurrency` cancellation, `timeout-minutes: 10`, cross-platform matrix across `ubuntu-latest` (3.10–3.13), `windows-latest` (3.12–3.13), and `macos-latest` (3.12–3.13), `pip install --no-build-isolation --dry-run .`, sdist verification, `git diff --check`, and `ruff format --check .`.
+- Hardened `.github/workflows/ci.yml` with `concurrency` cancellation, `timeout-minutes: 10`, cross-platform matrix across `ubuntu-latest` (3.10–3.13), `windows-latest` (3.12–3.13), and `macos-latest` (3.12–3.13), `pip install --dry-run .`, sdist verification, `git diff --check`, and `ruff format --check .`.
 - Updated `SECURITY.md` with an explicit non-sensitive coordination fallback when GitHub Private Vulnerability Reporting is disabled on the repository.
 - Updated `README.md` and `README_de.md` to reference both `tests/test_sensation_hub.py` and `tests/test_metadata.py` and link governance/license documents.
 - Added CLI option `--help` descriptions for `open-compute-gate` and aligned source formatting with `ruff format`.

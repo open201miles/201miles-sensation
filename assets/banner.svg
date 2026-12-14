@@ -57,7 +57,7 @@
 
   <!-- Left Domain Graphic Motif (x=40..310, y=30..270) -->
   
-    <!-- Ellmos Sensation: Permission-Gated Sensing & Zero-Egress Presence -->
+    <!-- 201miles-sensation: Permission-Gated Sensing & Zero-Egress Presence -->
     <g transform="translate(45, 35)">
       <!-- Outer Sensor Field Orbit -->
       <circle cx="130" cy="110" r="88" fill="none" stroke="#84cc16" stroke-width="1" stroke-dasharray="4 6" opacity="0.3"/>
@@ -99,12 +99,12 @@
   <g transform="translate(360, 0)">
     <!-- Top Category Badge -->
     <g transform="translate(0, 48)">
-      <rect width="308.8" height="24" rx="5" fill="#84cc16" fill-opacity="0.14" stroke="#84cc16" stroke-width="1"/>
-      <text x="12" y="16" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#84cc16">ELLMOS-AI // PERCEPTION // SENSOR GATES</text>
+      <rect width="294.4" height="24" rx="5" fill="#84cc16" fill-opacity="0.14" stroke="#84cc16" stroke-width="1"/>
+      <text x="12" y="16" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#84cc16">MILE201 // PERCEPTION // SENSOR GATES</text>
     </g>
 
     <!-- Repository Title -->
-    <text x="0" y="122" class="font-sans" font-size="44" font-weight="800" letter-spacing="-1" fill="url(#title-grad)">ellmos-sensation</text>
+    <text x="0" y="122" class="font-sans" font-size="44" font-weight="800" letter-spacing="-1" fill="url(#title-grad)">201miles-sensation</text>
 
     <!-- English Subtitle / Tagline -->
     <text x="0" y="158" class="font-sans" font-size="17" font-weight="500" fill="#94a3b8">Permission-Gated Sensing &amp; Zero-Egress Presence Detection</text>

@@ -61,7 +61,7 @@ def test_pep561_py_typed_and_required_release_files():
     assert (ROOT / "CHANGELOG.md").is_file()
 
     security_text = (ROOT / "SECURITY.md").read_text(encoding="utf-8")
-    assert "https://github.com/ellmos-ai/ellmos-sensation/security/advisories/new" in security_text
+    assert "https://github.com/open201miles/201miles-sensation/security/advisories/new" in security_text
     assert "Private Vulnerability Reporting is disabled" in security_text
     assert "Private Vulnerability Reporting im Repository deaktiviert ist" in security_text
     assert "48 hours" in security_text and "48 Stunden" in security_text
@@ -109,7 +109,7 @@ def test_sbom_ci_dependabot_and_security_hygiene_contracts():
         assert os_name in ci_text
     for py_ver in ('"3.10"', '"3.11"', '"3.12"', '"3.13"'):
         assert py_ver in ci_text
-    assert "pip install --no-build-isolation --dry-run ." in ci_text
+    assert "pip install --dry-run ." in ci_text
     assert "ruff check" in ci_text
     assert "ruff format --check" in ci_text
     assert "git diff --check" in ci_text
@@ -136,7 +136,7 @@ def test_module_manifest_v2_schema_compliance():
     assert manifest["boundaries"]["network"] == "none"
     assert manifest["boundaries"]["data"] == "user-local"
     assert manifest["source_of_truth"]["type"] == "git-repository"
-    assert manifest["source_of_truth"]["repository"] == "https://github.com/ellmos-ai/ellmos-sensation"
+    assert manifest["source_of_truth"]["repository"] == "https://github.com/open201miles/201miles-sensation"
 
 
 def test_gitignore_and_todo_status_contract():
