@@ -81,3 +81,6 @@ CONFLICT_REVIEW_LOG*
 *-WORKSTATION-LG*
 *-ASUS-GEI*
 *-IDEAPAD-GEI*
+
+# Internal steering file (not tracked in the public repository)
+TODO.md

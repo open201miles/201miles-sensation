@@ -168,11 +168,6 @@ def test_gitignore_and_todo_status_contract():
         host_suffix = "LG" if host_prefix == "WORKSTATION" else "GEI"
         assert f"*-{host_prefix}-{host_suffix}*" in gitignore
 
-    todo = (ROOT / "TODO.md").read_text(encoding="utf-8")
-    assert "## STATUS" in todo
-    assert "| Category" in todo
-    assert "**READY**" in todo
-
 
 def test_bilingual_readme_and_zero_personal_paths():
     readme_en = (ROOT / "README.md").read_text(encoding="utf-8")

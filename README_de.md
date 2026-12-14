@@ -4,7 +4,7 @@
 
 # ellmos-sensation
 
-[English](README.md) | **Deutsch**
+[English](README.md) | **Deutsch** · **LLM / Agent:** [llms.txt](llms.txt) · [SKILL.md](SKILL.md)
 
 Berechtigungsgesteuerte Gerätesensorik für das ellmos-Ökosystem (BACH, Open Ocean): Kamera-Präsenz („sitzt der Nutzer am PC?"), Mikrofon-Umgebungspegel, kurze Klangsignale und ein Präsenz-Gate, das `open-compute` mitteilt, wann die Desktop-Automation pausieren soll. Ein kleines, abhängigkeitsfreies Python-Paket um ausdrückliche, fail-closed Berechtigungen.
 
@@ -31,6 +31,10 @@ Benötigt Python 3.10 oder neuer; es gibt keine Laufzeitabhängigkeiten. Aus ein
 pip install -e .
 pip install -e ".[dev]"   # pytest
 ```
+
+### Kopierbarer LLM-Installationsauftrag
+
+> Lege eine isolierte virtuelle Umgebung an und installiere diesen Checkout hinein: `python -m venv .venv`, aktivieren (`.venv/Scripts/activate` unter Windows, sonst `source .venv/bin/activate`), dann `python -m pip install -e ".[dev]"`. Prüfe mit `ellmos-sensation status` und `python -m pytest -q`. Nicht in den System-Interpreter installieren. Kamera und Mikrofon bleiben ausgeschaltet, solange du sie nicht ausdrücklich freigibst.
 
 ## Nutzung
 
@@ -67,3 +71,7 @@ Die Tests liegen in `tests/test_sensation_hub.py` und `tests/test_metadata.py` (
 ## Lizenz
 
 [MIT](LICENSE), wie in `pyproject.toml` angegeben.
+
+---
+
+Idee & Abnahme: Geiger · Textassistenz: LLM-gestützt

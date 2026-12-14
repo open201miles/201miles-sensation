@@ -25,9 +25,9 @@
 
 Please **do not** report unpatched security vulnerabilities through public GitHub issues, pull requests, or discussions.
 
-Report vulnerabilities privately via **GitHub Private Vulnerability Reporting** when enabled:
-- **Advisory Portal:** <https://github.com/open201miles/201miles-sensation/security/advisories/new>
-- **Fallback (if Private Vulnerability Reporting is disabled on the repository):** Open a minimal, non-sensitive issue asking maintainer `@lukisch` to initiate a private disclosure channel — **never** include exploit code, reproduction payloads, secrets, or private captures in a public issue.
+Report vulnerabilities privately:
+1. **GitHub Private Vulnerability Reporting (preferred):** <https://github.com/open201miles/201miles-sensation/security/advisories/new>. As of 2026-12-14 Private Vulnerability Reporting is disabled on this repository; if the page returns `404`, use the fallback below.
+2. **Fallback (minimal contact request):** open an issue with the title `Security contact request` ([bug report template](https://github.com/open201miles/201miles-sensation/issues/new?template=bug_report.md&title=Security+contact+request)) that contains **no technical details** (no affected component, no reproduction steps, no exploit code, no secrets or private captures). The maintainer replies there and agrees a private channel with you. Do not post details before that.
 
 Include affected version, platform, minimal reproduction steps, and impact assessment. Never include live credentials or personal hardware captures in reports.
 
@@ -61,9 +61,9 @@ Our binding response and remediation targets (`INV-SLA-09` & `INV-SLA-10`):
 
 Bitte melden Sie ungepatchte Sicherheitslücken **niemals** über öffentliche GitHub-Issues, Pull-Requests oder Diskussionen.
 
-Nutzen Sie vorrangig die vertrauliche Meldung über **GitHub Private Vulnerability Reporting** (sofern aktiviert):
-- **Sicherheitsmeldung einreichen:** <https://github.com/open201miles/201miles-sensation/security/advisories/new>
-- **Fallback (falls Private Vulnerability Reporting im Repository deaktiviert ist):** Erstellen Sie ein minimales, nicht-sensibles Issue mit der Bitte an Maintainer `@lukisch`, einen privaten Meldekanal einzurichten — veröffentlichen Sie dort **niemals** Exploit-Code, Reproduktionsdaten, Secrets oder private Aufnahmen.
+Melden Sie vertraulich:
+1. **GitHub Private Vulnerability Reporting (bevorzugt):** <https://github.com/open201miles/201miles-sensation/security/advisories/new>. Stand 2026-12-14 ist Private Vulnerability Reporting im Repository deaktiviert ist; liefert die Seite `404`, nutzen Sie den Ausweg unten.
+2. **Ausweg (minimale Kontaktanfrage):** Eröffnen Sie ein Issue mit dem Titel `Security contact request` ([Bug-Report-Vorlage](https://github.com/open201miles/201miles-sensation/issues/new?template=bug_report.md&title=Security+contact+request)) **ohne technische Details** (keine betroffene Komponente, keine Reproduktionsschritte, kein Exploit-Code, keine Secrets oder privaten Aufnahmen). Der Maintainer antwortet dort und vereinbart mit Ihnen einen privaten Kanal. Bis dahin keine Details posten.
 
 Verbindliche Reaktions- und Behebungsziele (`INV-SLA-09` & `INV-SLA-10`):
 - **Eingangsbestätigung:** innerhalb von **48 Stunden**
