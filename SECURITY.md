@@ -35,7 +35,7 @@ Report vulnerabilities privately:
 
 Include affected version, platform, minimal reproduction steps, and impact assessment. Never include live credentials or personal hardware captures in reports.
 
-Our binding response and remediation targets (`INV-SLA-09` & `INV-SLA-10`):
+Our response and remediation targets (`INV-SLA-09` & `INV-SLA-10`):
 - **Acknowledgement:** within **48 hours**
 - **Initial triage & severity assessment:** within **5 business days**
 - **Remediation SLA (patch or documented mitigation for confirmed vulnerabilities):** within **30 calendar days**
@@ -69,7 +69,7 @@ Melden Sie vertraulich:
 1. **GitHub Private Vulnerability Reporting (bevorzugt):** <https://github.com/open201miles/201miles-sensation/security/advisories/new>. Stand 2026-12-14 ist Private Vulnerability Reporting im Repository deaktiviert ist; liefert die Seite `404`, nutzen Sie den Ausweg unten.
 2. **Ausweg (minimale Kontaktanfrage):** Eröffnen Sie ein Issue mit dem Titel `Security contact request` ([Bug-Report-Vorlage](https://github.com/open201miles/201miles-sensation/issues/new?template=bug_report.md&title=Security+contact+request)) **ohne technische Details** (keine betroffene Komponente, keine Reproduktionsschritte, kein Exploit-Code, keine Secrets oder privaten Aufnahmen). Der Maintainer antwortet dort und vereinbart mit Ihnen einen privaten Kanal. Bis dahin keine Details posten.
 
-Verbindliche Reaktions- und Behebungsziele (`INV-SLA-09` & `INV-SLA-10`):
+Reaktions- und Behebungsziele (`INV-SLA-09` & `INV-SLA-10`):
 - **Eingangsbestätigung:** innerhalb von **48 Stunden**
 - **Ersteinschätzung & Schweregrad-Triage:** innerhalb von **5 Werktagen**
-- **Behebungszusage (Patch oder dokumentierte Risikominderung für bestätigte Schwachstellen):** innerhalb von **30 Kalendertagen**
+- **Behebungsziel (Patch oder dokumentierte Risikominderung für bestätigte Schwachstellen):** innerhalb von **30 Kalendertagen**

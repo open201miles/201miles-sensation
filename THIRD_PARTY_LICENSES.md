@@ -39,4 +39,4 @@ Build and development dependencies are used exclusively for packaging, testing, 
 | `INV-E08-03` (Copyleft Boundary) | `PASS` | `100%` permissive (`MIT` / `PSF-2.0`); `0%` AGPL/GPL/LGPL dependencies across runtime, build, and test scopes. |
 | `INV-SAFE-04` (Fail-Closed Gate & Strict Permissions) | `PASS` | `SensationPermissions` (`camera=False`, `microphone=False` default) rejects non-`bool` truthy coercion (`CWE-704`) and method overwrite; `OpenComputePresenceGate` rejects `NaN`/`Inf`/negative idle values (`CWE-20`); `boundaries.network = "none"`. |
 | `INV-SLA-09` (Acknowledgement & Triage SLA) | `PASS` | **48 hours** acknowledgement (`48 Stunden` Eingangsbestätigung) and **5 business days** initial triage (`5 Werktage` Ersteinschätzung) via GitHub Private Vulnerability Reporting in `SECURITY.md`. |
-| `INV-SLA-10` (Remediation SLA) | `PASS` | Targeted **30 calendar days** remediation SLA (`30 Kalendertage` Behebungsfrist) for confirmed vulnerabilities in `SECURITY.md`. |
+| `INV-SLA-10` (Remediation SLA) | `PASS` | Targeted **30 calendar days** remediation SLA (`30 Kalendertage` Behebungsziel) for confirmed vulnerabilities in `SECURITY.md`. |
