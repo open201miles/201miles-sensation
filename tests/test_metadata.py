@@ -62,8 +62,9 @@ def test_pep561_py_typed_and_required_release_files():
 
     security_text = (ROOT / "SECURITY.md").read_text(encoding="utf-8")
     assert "https://github.com/open201miles/201miles-sensation/security/advisories/new" in security_text
-    assert "Private Vulnerability Reporting is disabled" in security_text
-    assert "Private Vulnerability Reporting im Repository deaktiviert ist" in security_text
+    assert "is disabled" not in security_text.lower()
+    assert "deaktiviert" not in security_text.lower()
+    assert "Security contact request" in security_text
     assert "48 hours" in security_text and "48 Stunden" in security_text
     assert "5 business days" in security_text and "5 Werktagen" in security_text
     assert "30 calendar days" in security_text and "30 Kalendertagen" in security_text
